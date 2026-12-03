@@ -1,0 +1,31 @@
+.block-container {
+    padding-top: 2rem;
+}
+
+h1 {
+    color: #F28C28;
+    text-align: center;
+}
+
+h2 {
+    color: #F28C28;
+}
+
+h3 {
+    color: #FFB347;
+}
+
+div[data-testid="metric-container"] {
+    background-color: #1B1E27;
+    border: 2px solid #F28C28;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.stDataFrame {
+    border-radius: 15px;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #1B1E27;
+}
