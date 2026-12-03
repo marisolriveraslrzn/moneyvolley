@@ -1,31 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@600;700&display=swap');
+
+/* =========================================================
+   1. FONDO: ESTADIO ILUMINADO + CANCHA TÁCTICA
+   ========================================================= */
+[data-testid="stAppViewContainer"] {
+    background-color: #0E131F;
+    background-image: 
+        radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.16) 0%, transparent 55%),
+        radial-gradient(circle at 85% 30%, rgba(255, 107, 0, 0.10) 0%, transparent 45%),
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    background-attachment: fixed;
+}
+
+[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
 .block-container {
-    padding-top: 2rem;
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+    max-width: 1200px;
+}
+
+/* =========================================================
+   2. TIPOGRAFÍA DEPORTIVA
+   ========================================================= */
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 h1 {
-    color: #F28C28;
+    color: #FF6B00;
     text-align: center;
+    font-size: 3.2rem !important;
+    text-shadow: 0px 4px 18px rgba(255, 107, 0, 0.4);
+    margin-bottom: 0.2rem;
 }
 
 h2 {
-    color: #F28C28;
+    color: #FF8C38;
+    border-left: 5px solid #FF6B00;
+    padding-left: 12px;
+    margin-top: 1.5rem;
 }
 
 h3 {
-    color: #FFB347;
+    color: #F7C582;
+    font-weight: 600;
 }
 
+/* =========================================================
+   3. GLASSMORPHISM (BANNER, MÉTRICAS, ALERTAS Y SIDEBAR)
+   ========================================================= */
+.hero-banner {
+    background: rgba(22, 27, 40, 0.55);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 107, 0, 0.45);
+    border-top: 3px solid #FF6B00;
+    border-radius: 18px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    margin-bottom: 1.8rem;
+}
+
+.hero-subtitle {
+    color: #F7C582;
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 1.2rem;
+}
+
+.badge-row {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.haikyuu-badge {
+    background: rgba(255, 107, 0, 0.14);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 107, 0, 0.5);
+    color: #FFB37B;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Tarjetas de Métricas (KPIs) */
 div[data-testid="metric-container"] {
-    background-color: #1B1E27;
-    border: 2px solid #F28C28;
-    padding: 15px;
-    border-radius: 15px;
+    background: rgba(22, 27, 40, 0.55);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 5px solid #FF6B00;
+    padding: 18px 20px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
-.stDataFrame {
-    border-radius: 15px;
+div[data-testid="metric-container"]:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255, 107, 0, 0.7);
 }
 
+div[data-testid="stMetricLabel"] {
+    color: #F7C582 !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+div[data-testid="stMetricValue"] {
+    font-family: 'Oswald', sans-serif !important;
+    color: #FFFFFF !important;
+    font-size: 2.2rem !important;
+}
+
+/* Sidebar translúcido */
 [data-testid="stSidebar"] {
-    background-color: #1B1E27;
+    background: rgba(14, 19, 31, 0.78) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Alertas (st.info, st.success) */
+div[data-testid="stAlert"] {
+    background: rgba(22, 27, 40, 0.6) !important;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 5px solid #FF6B00;
+    color: #F4F4F6;
+    border-radius: 12px;
+}
+
+/* DataFrames */
+.stDataFrame {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
 }
